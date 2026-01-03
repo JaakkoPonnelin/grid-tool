@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+guid: 70c8faa0311f06e4bbc9756a37b3079e
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _HexagonMask: {instanceID: 0}
+  - _ImageToReveal: {instanceID: 0}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
